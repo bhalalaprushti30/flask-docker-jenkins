@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'yourdockerhubusername/flask-docker-jenkins'
+        IMAGE_NAME = 'bhalalaprushti30/flask-docker-jenkins'
         DOCKER_CREDENTIALS = 'dockerhub-creds'
     }
 
